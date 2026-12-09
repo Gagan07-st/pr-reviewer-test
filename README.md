@@ -1,2 +1,1 @@
-wow kya ladka hai
-new hai lode
+s-agents chanle lga betichod
